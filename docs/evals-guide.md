@@ -189,6 +189,12 @@ npm run benchmark:quant:e2e -- --case stock-fundamental-maotai --repeat 3
 npm run benchmark:quant:e2e -- --model deepseek-v4-flash --case stock-fundamental-maotai
 ```
 
+可在[公开用例列表](../benchmarks/signalforge/cases.json)查找 `id`。需要核对多条用例时，可重复传入 `--case`：
+
+```bash
+npm run benchmark:quant:contract -- --case stock-fundamental-maotai --case index-technical-hs300
+```
+
 标准研究请求在产品中可能进入零模型 Token 的可信模板编译路径。单独验证
 `model_custom` 用例时，需显式设置 `SIGNALFORGE_EVAL_FORCE_MODEL_AGENT=1`，
 使已准备好数据的标准请求也走模型生成。Linux 示例：
