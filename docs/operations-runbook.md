@@ -27,12 +27,13 @@ uv run signalforge-market-api
 npm run dev:web
 ```
 
-检查：
+市场数据服务使用 `8000`，Web 应用使用 `3000`。分别检查两个进程：
 
 ```bash
 npm run doctor
 curl http://127.0.0.1:8000/health
 curl http://127.0.0.1:8000/api/v1/foundation/status
+curl http://127.0.0.1:3000/api/ready
 ```
 
 如果只想看页面结构，可以用降级模式；涉及真实行情、补数、策略平台时不要长期保持 offline：
